@@ -186,7 +186,7 @@ int main() {
     while (choice != 4) {
 
         printf("\n================================\n");
-        printf("       MONSTER HUNTER RPG\n");
+        printf("       DEADLY DUNGEONS\n");
         printf("================================\n");
 
         printf("1. Fight Monster\n");

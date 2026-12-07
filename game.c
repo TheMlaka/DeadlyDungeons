@@ -12,7 +12,7 @@ void fightMonster(int *playerHP, int playerDamage, int *playerCoins) {
     printf("\n=== CHOOSE YOUR MONSTER ===\n");
     printf("1. Goblin\n");
     printf("2. Wild Wolf\n");
-    printf("3. Ogre\n");
+    printf("3. Org\n");
     printf("Choose monster: ");
     scanf("%d", &monsterChoice);
 
